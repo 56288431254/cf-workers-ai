@@ -13,7 +13,7 @@
 	"author": "codebam",
 	"license": "Apache-2.0",
 	"devDependencies": {
-		"@babel/preset-env": "^8.0.7",
+		"@babel/preset-env": "^8.1.5",
 		"@cloudflare/workers-types": "^5.20261127.1",
 		"@typescript-eslint/eslint-plugin": "^8.74.0",
 		"@typescript-eslint/parser": "^8.74.0",
